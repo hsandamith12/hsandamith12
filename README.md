@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi there I'm Hansa 
+Level 5 Digita student at UA92,
+##about me
+curently studying data base , cyber securiry and AI.
+##skills
+SQL, python, HTML and CSS
+
 
 <!--
 **hsandamith12/hsandamith12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
